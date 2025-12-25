@@ -1,0 +1,140 @@
+/* -------- RESET -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* -------- BODY STATES -------- */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: system-ui, sans-serif;
+  transition: background-color 0.5s ease;
+}
+
+body.focus-mode {
+  background-color: #fbe9e7;
+}
+
+body.break-mode {
+  background-color: #e8f5e9;
+}
+
+/* -------- APP -------- */
+.app {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* -------- HEADER -------- */
+
+
+/* -------- TIMER -------- */
+.timer-section {
+  margin-bottom: 2rem;
+}
+
+.ring-wrapper {
+  position: relative;
+  width: 280px;
+  margin: 0 auto;
+}
+
+.progress-ring {
+  width: 100%;
+  height: auto;
+}
+
+.ring-bg {
+  fill: none;
+  stroke: #e0e0e0;
+  stroke-width: 8;
+}
+
+.ring-progress {
+  fill: none;
+  stroke: #ff6b6b;
+  stroke-width: 8;
+  stroke-linecap: round;
+
+  transform: rotate(-90deg);
+  transform-origin: center;
+  transition: stroke-dashoffset 1s linear;
+}
+
+/* -------- TIMER TEXT -------- */
+.timer-text {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.time {
+  font-family: "Courier New", monospace;
+  font-size: 5.2rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.label {
+  font-size: 1.2rem;
+  letter-spacing: 0.15em;
+  color: #555;
+}
+
+/* -------- CONTROLS -------- */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+/* Start / Pause button */
+.primary {
+  background-color: #ff6b6b; /* SAME as progress ring */
+  color: white;
+  padding: 0.7rem 1.6rem;
+  font-size: 1rem;
+}
+
+/* Reset button = eraser style */
+.reset {
+  background-color: #fff3e0; /* copybook eraser feel */
+  padding: 0.6rem;
+}
+
+.reset img {
+  width: 20px;
+  height: 20px;
+}
+
+/* -------- STATUS -------- */
+.status {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+
+

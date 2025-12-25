@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="focus-mode">
+
+  <main class="app">
+
+   
+    <!-- TIMER -->
+    <section class="timer-section">
+      <div class="ring-wrapper">
+
+        <svg class="progress-ring" viewBox="0 0 280 280">
+          <circle class="ring-bg" r="130" cx="140" cy="140" />
+          <circle
+            class="ring-progress"
+            r="130"
+            cx="140"
+            cy="140"
+            stroke-dasharray="817"
+            stroke-dashoffset="0"
+          />
+        </svg>
+
+        <div class="timer-text">
+          <div class="time" id="timeDisplay">02:00</div>
+          <div class="label" id="timerLabel">FOCUS</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTROLS -->
+    <section class="controls">
+      <button class="btn primary" id="toggleBtn">▶ START</button>
+
+      <!-- Reset = eraser icon only -->
+      <button class="btn reset" id="resetBtn" aria-label="Reset timer">
+        <img
+          src="https://icon-library.com/images/revert-icon/revert-icon-15.jpg"
+          alt="Reset"
+        />
+      </button>
+    </section>
+
+    <!-- STATUS -->
+    <footer class="status">
+      Completed: <span id="completedCount">0</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
